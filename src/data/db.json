@@ -1,0 +1,17 @@
+
+{
+    "posts": [
+        {
+            "id": "admin",
+            "name": "adminUser",
+            "password": "admin",
+            "role": "admin"
+        },
+        {
+            "id": "saler",
+            "name": "salesUser",
+            "password": "saler",
+            "role": "saler"
+        }
+    ]
+}

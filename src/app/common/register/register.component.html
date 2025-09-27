@@ -1,0 +1,48 @@
+<form class="example-form" [formGroup]="registerForm" (ngSubmit)="ProceedReister()">
+    <mat-card>
+        <mat-card-header>
+            <h2>New Registeration</h2>
+        </mat-card-header>
+        <mat-card-content>
+
+            <mat-form-field class="example-full-width">
+                <mat-label>UserName</mat-label>
+                <input matInput placeholder="UserName" formControlName="UserName" name="UserName">
+                <!-- <div *ngIf="UserName.invalid && UserName.touched">This UserName is required</div> -->
+            </mat-form-field>
+            <mat-form-field class="example-full-width">
+                <mat-label>Name</mat-label>
+                <input matInput placeholder="name" formControlName="name" name="name">
+                <!-- <div *ngIf="UserName.invalid && UserName.touched">This UserName is required</div> -->
+            </mat-form-field>
+            <mat-form-field class="example-full-width">
+                <mat-label>Email</mat-label>
+                <input matInput placeholder="email" formControlName="email" name="email">
+                <!-- <div *ngIf="UserName.invalid && UserName.touched">This UserName is required</div> -->
+            </mat-form-field>
+            <mat-form-field class="example-full-width">
+                <mat-label>Role</mat-label>
+                <mat-select>
+                    @for (item of Roles; track item) {
+                    <mat-option [value]="item.value">{{item.viewValue}}</mat-option>
+                    }
+                </mat-select>
+            </mat-form-field>
+
+            <!-- <mat-form-field class="example-full-width">
+            <mat-label>Password</mat-label>
+            <input required matInput placeholder="Password" name="Password" type="Password" [(ngModel)]="_logInData.Password"
+                #Password="ngModel">
+        </mat-form-field> -->
+
+
+        </mat-card-content>
+        <mat-card-actions>
+            <!-- <button type="submit" mat-raised-button color="primary" [disabled]="logInForm.invalid">LogIn</button> -->
+            <button type="submit" mat-raised-button color="primary">Register</button>
+            <a mat-raised-button color="accent" routerLink="/LogIn">LogIn</a>
+        </mat-card-actions>
+    </mat-card>
+</form>
+
+
